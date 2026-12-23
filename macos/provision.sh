@@ -11,6 +11,7 @@ brew install git
 brew install gh
 brew install golang
 brew install proj
+brew install kind
 brew install krew
 brew install kube-ps1
 brew install kubectl
