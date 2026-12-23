@@ -8,6 +8,7 @@ brew install fluxcd/tap/flux
 brew install gdal
 brew install geos
 brew install git
+brew install gh
 brew install golang
 brew install proj
 brew install krew
@@ -38,6 +39,7 @@ brew install --cask basictex
 brew install --cask firefox
 brew install --cask flutter
 brew install --cask freelens
+brew install --cask github
 brew install --cask google-chrome
 brew install --cask iterm2
 brew install --cask microsoft-teams
