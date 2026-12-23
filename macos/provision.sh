@@ -31,6 +31,9 @@ brew install --cask freelens
 brew install --cask google-chrome
 brew install --cask iterm2
 brew install --cask microsoft-teams
+brew install --cask postico
+brew install --cask postman
+brew install --cask qgis
 brew install --cask raycast
 brew install --cask rectangle
 brew install --cask slack
