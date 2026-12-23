@@ -6,6 +6,7 @@ brew install dnsmasq
 brew install fluxcd/tap/flux
 brew install git
 brew install golang
+brew install krew
 brew install kube-ps1
 brew install kubectl
 brew install kubectx
